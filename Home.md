@@ -2,7 +2,7 @@
 
 ![Playtime (2)](https://user-images.githubusercontent.com/46586676/170032353-2728456e-cbdc-4e19-a4b4-226dd044873b.png)
 
-To use this you will need [Python-NBT](https://github.com/TowardtheStars/Python-NBT) and [pandas](https://github.com/pandas-dev/pandas/) as well as Python 3.8 or higher (may work with lower but not tested)
+To use this you will need [Python-NBT](https://github.com/TowardtheStars/Python-NBT), [pandas](https://github.com/pandas-dev/pandas/) and [openpyxl](https://openpyxl.readthedocs.io/en/stable/) as well as Python 3.8 or higher (may work with lower but not tested)
 
 This is my first somewhat useful python script, but I know it could use lots of improvement. 
 
