@@ -30,4 +30,4 @@ It tracks lots of interesting things.
 ### For CMD use simply call the script and enter in the desired information. 
 > python NBTPull.py
 
-![Screenshot 2022-05-24 074854](https://user-images.githubusercontent.com/46586676/170038982-76fd8365-ae9c-474e-8816-ba4e3fe27658.png)
+
